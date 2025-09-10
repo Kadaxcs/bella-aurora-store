@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bella Aurora Design System - Elegant Jewelry Brand */
+
+@layer base {
+  :root {
+    /* Bella Aurora Brand Colors */
+    --background: 35 25% 98%;
+    --foreground: 25 15% 15%;
+    
+    /* Card backgrounds */
+    --card: 35 30% 96%;
+    --card-foreground: 25 15% 15%;
+    
+    /* Popover */
+    --popover: 35 25% 98%;
+    --popover-foreground: 25 15% 15%;
+    
+    /* Primary - Elegant Gold */
+    --primary: 45 85% 55%;
+    --primary-foreground: 35 25% 98%;
+    
+    /* Secondary - Soft Rose */
+    --secondary: 350 35% 92%;
+    --secondary-foreground: 25 15% 15%;
+    
+    /* Muted */
+    --muted: 35 20% 94%;
+    --muted-foreground: 25 15% 45%;
+    
+    /* Accent - Rose Gold */
+    --accent: 15 65% 75%;
+    --accent-foreground: 25 15% 15%;
+    
+    /* Destructive */
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 35 25% 98%;
+    
+    /* Border */
+    --border: 35 25% 90%;
+    --input: 35 25% 90%;
+    --ring: 45 85% 55%;
+    
+    /* Chart colors */
+    --chart-1: 45 85% 55%;
+    --chart-2: 15 65% 75%;
+    --chart-3: 350 35% 85%;
+    --chart-4: 25 15% 45%;
+    --chart-5: 35 20% 94%;
+    
+    /* Bella Aurora Custom Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(45 85% 55%) 0%, hsl(15 65% 75%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(350 35% 92%) 0%, hsl(35 30% 96%) 100%);
+    --gradient-background: linear-gradient(180deg, hsl(35 25% 98%) 0%, hsl(350 35% 97%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(350 35% 95%) 0%, hsl(35 25% 98%) 50%, hsl(45 85% 95%) 100%);
+    
+    /* Elegant Shadows */
+    --shadow-elegant: 0 10px 40px -10px hsl(45 85% 55% / 0.15);
+    --shadow-glow: 0 0 30px hsl(45 85% 55% / 0.2);
+    --shadow-soft: 0 4px 20px -5px hsl(350 35% 85% / 0.3);
+    
+    /* Glass effect */
+    --glass-bg: hsl(35 30% 96% / 0.85);
+    --glass-border: hsl(45 85% 55% / 0.15);
+    
+    /* E-commerce specific colors */
+    --price: 142 76% 36%;
+    --price-foreground: 35 25% 98%;
+    --sale: 0 62% 50%;
+    --sale-foreground: 35 25% 98%;
+    
+    /* Radius */
+    --radius: 1rem;
+
+    /* Sidebar */
+    --sidebar-background: 35 25% 98%;
+    --sidebar-foreground: 25 15% 15%;
+    --sidebar-primary: 45 85% 55%;
+    --sidebar-primary-foreground: 35 25% 98%;
+    --sidebar-accent: 35 20% 94%;
+    --sidebar-accent-foreground: 25 15% 15%;
+    --sidebar-border: 35 25% 90%;
+    --sidebar-ring: 45 85% 55%;
+  }
+
+  .dark {
+    /* Dark mode - Elegant Jewelry */
+    --background: 25 15% 8%;
+    --foreground: 35 25% 95%;
+    
+    --card: 25 15% 10%;
+    --card-foreground: 35 25% 95%;
+    
+    --popover: 25 15% 8%;
+    --popover-foreground: 35 25% 95%;
+    
+    --primary: 45 85% 60%;
+    --primary-foreground: 25 15% 8%;
+    
+    --secondary: 350 35% 20%;
+    --secondary-foreground: 35 25% 95%;
+    
+    --muted: 25 15% 15%;
+    --muted-foreground: 25 15% 65%;
+    
+    --accent: 15 65% 70%;
+    --accent-foreground: 25 15% 8%;
+    
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 35 25% 95%;
+    
+    --border: 25 15% 20%;
+    --input: 25 15% 20%;
+    --ring: 45 85% 60%;
+    
+    --chart-1: 45 85% 60%;
+    --chart-2: 15 65% 70%;
+    --chart-3: 350 35% 70%;
+    --chart-4: 25 15% 65%;
+    --chart-5: 25 15% 15%;
+    
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(45 85% 60%) 0%, hsl(15 65% 70%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(350 35% 20%) 0%, hsl(25 15% 15%) 100%);
+    --gradient-background: linear-gradient(180deg, hsl(25 15% 8%) 0%, hsl(350 35% 10%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(350 35% 12%) 0%, hsl(25 15% 8%) 50%, hsl(45 85% 15%) 100%);
+    
+    /* Dark shadows */
+    --shadow-elegant: 0 10px 40px -10px hsl(45 85% 60% / 0.25);
+    --shadow-glow: 0 0 30px hsl(45 85% 60% / 0.3);
+    --shadow-soft: 0 4px 20px -5px hsl(350 35% 70% / 0.2);
+    
+    /* Dark glass effect */
+    --glass-bg: hsl(25 15% 15% / 0.85);
+    --glass-border: hsl(45 85% 60% / 0.2);
+
+    --price: 142 76% 36%;
+    --price-foreground: 35 25% 95%;
+    --sale: 0 62% 50%;
+    --sale-foreground: 35 25% 95%;
+
+    /* Sidebar - Dark theme */
+    --sidebar-background: 25 15% 8%;
+    --sidebar-foreground: 35 25% 95%;
+    --sidebar-primary: 45 85% 60%;
+    --sidebar-primary-foreground: 25 15% 8%;
+    --sidebar-accent: 25 15% 15%;
+    --sidebar-accent-foreground: 35 25% 95%;
+    --sidebar-border: 25 15% 20%;
+    --sidebar-ring: 45 85% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Open Sans", sans-serif;
+    background: var(--gradient-background);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+  }
+
+  .font-heading {
+    font-family: "Playfair Display", serif;
+  }
+
+  .font-subheading {
+    font-family: "Montserrat", sans-serif;
+  }
+
+  .font-body {
+    font-family: "Open Sans", sans-serif;
+  }
+}
+
+/* Bella Aurora Elegant Design System */
+@layer utilities {
+  .bella-aurora-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 1rem;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.3s ease;
+  }
+  
+  .bella-aurora-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .bella-aurora-glow {
+    position: relative;
+  }
+  
+  .bella-aurora-glow::after {
+    content: '';
+    position: absolute;
+    inset: -10px;
+    background: var(--gradient-primary);
+    filter: blur(20px);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+    border-radius: inherit;
+  }
+  
+  .bella-aurora-glow:hover::after {
+    opacity: 0.15;
+  }
+  
+  .bella-aurora-button {
+    background: var(--gradient-primary);
+    border: none;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border-radius: 0.75rem;
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .bella-aurora-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s ease;
+  }
+  
+  .bella-aurora-button:hover::before {
+    left: 100%;
+  }
+  
+  .bella-aurora-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-elegant);
+  }
+  
+  .bella-aurora-text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+  }
+  
+  .bella-aurora-border {
+    border: 2px solid transparent;
+    background: linear-gradient(var(--background), var(--background)) padding-box, 
+                var(--gradient-primary) border-box;
+    border-radius: 1rem;
+  }
+  
+  .bella-aurora-hero {
+    background: var(--gradient-hero);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .bella-aurora-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 20%, hsl(45 85% 55% / 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 70% 80%, hsl(15 65% 75% / 0.1) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  
+  .bella-aurora-product-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--glass-border);
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+    overflow: hidden;
+  }
+  
+  .bella-aurora-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-elegant);
+    border-color: hsl(45 85% 55% / 0.3);
+  }
+  
+  .bella-aurora-price {
+    color: hsl(var(--price));
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+  }
+  
+  @keyframes bella-aurora-shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  
+  @keyframes bella-aurora-float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+  }
+  
+  @keyframes bella-aurora-pulse {
+    0%, 100% { 
+      box-shadow: 0 0 20px hsl(45 85% 55% / 0.2);
+    }
+    50% { 
+      box-shadow: 0 0 40px hsl(45 85% 55% / 0.4), 0 0 60px hsl(15 65% 75% / 0.2);
+    }
+  }
+  
+  .bella-aurora-shimmer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+    animation: bella-aurora-shimmer 2s infinite;
+  }
+  
+  .bella-aurora-float {
+    animation: bella-aurora-float 4s ease-in-out infinite;
+  }
+  
+  .bella-aurora-pulse {
+    animation: bella-aurora-pulse 3s ease-in-out infinite;
+  }
+
+  /* Responsive utilities */
+  .bella-aurora-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .bella-aurora-section {
+    @apply py-16 lg:py-24;
+  }
+}
+
